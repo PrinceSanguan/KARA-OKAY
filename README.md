@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/latest"><img src="https://img.shields.io/badge/Download-Phone_%26_TV-00C39A?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android phone and TV"></a>
-  <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.3.0"><img src="https://img.shields.io/badge/Download-Windows_PC-0A6B4E?style=for-the-badge" alt="Download for Windows PC"></a>
+  <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0"><img src="https://img.shields.io/badge/Download-Windows_PC-0A6B4E?style=for-the-badge" alt="Download for Windows PC"></a>
   <img src="https://img.shields.io/badge/Price-Free-72F5B6?style=for-the-badge&labelColor=00301F" alt="Free">
 </p>
 
@@ -24,7 +24,7 @@
 | 📱 **Android phone or tablet** | [**Kara-okay 1.9.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest): tap `Kara-okay-1.9.0.apk` under **Assets** |
 | 📺 **Android TV, Google TV or TV box** | The same app: see [On a TV](#on-a-tv) below |
 | 🚗 **Android car stereo** | The same app, Android 6.0 or newer: see [Will it run on my device?](#will-it-run-on-my-device) |
-| 💻 **Windows laptop or PC** | [**Kara-okay PC 1.3.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.3.0): click `Kara-okay-PC-Setup-1.3.0.exe` under **Assets** |
+| 💻 **Windows laptop or PC** | [**Kara-okay PC 1.4.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0): click `Kara-okay-PC-Setup-1.4.0.exe` under **Assets** |
 
 > **Tagalog:** Sa phone, buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `.apk`, tapos **Install**. Sa TV, gamitin ang libreng **Downloader** app. Sa PC, i-click ang `.exe`, buksan, at kapag lumabas ang *"Windows protected your PC"*, i-click ang **More info → Run anyway**. Libre lahat, walang bayad.
 
@@ -82,20 +82,21 @@ Kara-okay's videoke on a Windows laptop or PC, plus what a phone can't do:
 
 The same 47,000+ songs by number. Your own MIDI, KAR and MP3 songs, karaoke videos and `.sf2` sounds work too: just drag them onto the window. [How to install it](#on-a-windows-laptop-or-pc).
 
-### 🆕 New in PC 1.3
+### 🆕 New in PC 1.4
 
-We asked what you wanted on the PC, 45 of you answered, and here it is. Salamat!
+You commented, we read every one, and here it is. Salamat!
 
 | | |
 |---|---|
-| 🎵 **Music between songs** | Pick a folder of MP3s under **♪ Music**: it plays while nobody sings, fades out for a song and comes back after. |
-| ▶️ **YouTube links** | Copy a video's link on YouTube and press **▶ YouTube** (or paste it on the phone remote): it joins the reserved songs and plays in YouTube's own player. |
-| 👏 **Applause** | A button, or the **A** key, while someone sings. |
-| 💬 **More of your asks** | Bigger stage text, blue lyrics with a white edge, your own 4 3 2 1 and GO pictures, hide categories such as Worship or Christmas, add a `.zip` of songs, favourites while singing and in DJ mode, the QR in any corner, ideas for the next song, one-click mic effects. |
-| 🛠️ **Fixed from your comments** | New songs no longer empties the list, a faster start, the score with Bluetooth speakers and with songs that have no melody, background videos that stay, guests can't change the key, the phone remote over the PC's own hotspot, and scrollbars. |
-| 📱 **The phone's 1.9** | The Major sound by default again, find a song by its lyrics, admins and guests on the phone remote, messages on the screen, and long background videos. |
+| 🌐 **Online songs** | A song Kara-okay doesn't have? Search it under **🌐 Online** (karaoke versions first) and press **Reserve**: it plays at its turn on the stage, with a score at the end. Needs the internet. |
+| 🔒 **Settings PIN** | Guests can't change your settings: Settings, Sound devices and the Controller ask for the PIN. Singing never does. |
+| 🖼️ **Your backgrounds, sorted** | Add a whole folder at once; your own videos show a preview and their name; each folder is a category, with **Random** for a new one each song. |
+| 📷 **Camera as the background** | A webcam or USB camera behind the lyrics, on the laptop and the TV, so the singers see themselves. |
+| 📤 **Playlists to another PC** | Export every playlist and your favourites to one file, and import them on another PC. |
+| 🏆 **Score ON/OFF in one click** | The **Score** button, or **Ctrl + S**: off for a singing contest. |
+| 🛠️ **Fixed** | The Bluetooth remote connects again after Bluetooth is turned off and on, or the PC sleeps. |
 
-Already on PC 1.2.0? Open Kara-okay and it offers the update. Your own songs, favourites, playlists and settings stay; the new sound, backgrounds and lyrics search download once (about 680 MB).
+Already on PC 1.3.0 or older? Open Kara-okay and it offers the update. Your own songs, favourites, playlists and settings stay.
 
 ## Screenshots
 
@@ -176,7 +177,7 @@ No Android on your TV? Since 1.9 your phone can put the stage on it: mirror the 
 
 ### On a Windows laptop or PC
 
-1. Open [Kara-okay PC 1.3.0](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.3.0) and click **Kara-okay-PC-Setup-1.3.0.exe** under **Assets** (125 MB).
+1. Open [Kara-okay PC 1.4.0](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0) and click **Kara-okay-PC-Setup-1.4.0.exe** under **Assets** (125 MB).
 2. Open the file. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**. Kara-okay is new, so Windows doesn't know it yet. It is not a virus.
 3. Pick **Install for all users**, and click **Yes** when Windows asks.
 4. Click **Next** until **Install**, then **Finish**. Kara-okay opens and downloads the songs and sounds once (about 800 MB). After that, it works without internet.
@@ -218,7 +219,7 @@ On a PC, Windows asks once for your OK while installing. Kara-okay PC records wh
 <details>
 <summary><b>Windows says "Windows protected your PC". What do I do?</b></summary>
 <br>
-Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for new apps it doesn't know yet; it goes away as more people install Kara-okay. It is not a virus. If you want to check the file, its SHA-256 is on the <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.3.0">release page</a>.
+Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for new apps it doesn't know yet; it goes away as more people install Kara-okay. It is not a virus. If you want to check the file, its SHA-256 is on the <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0">release page</a>.
 </details>
 
 <details>
