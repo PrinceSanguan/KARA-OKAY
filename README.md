@@ -21,7 +21,7 @@
 
 | Where will you sing? | Get it here |
 |---|---|
-| 📱 **Android phone or tablet** | [**Kara-okay 1.9.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest): tap `Kara-okay-1.9.0.apk` under **Assets** |
+| 📱 **Android phone or tablet** | [**Kara-okay 2.0.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest): tap `Kara-okay-2.0.0.apk` under **Assets** |
 | 📺 **Android TV, Google TV or TV box** | The same app: see [On a TV](#on-a-tv) below |
 | 🚗 **Android car stereo** | The same app, Android 6.0 or newer: see [Will it run on my device?](#will-it-run-on-my-device) |
 | 💻 **Windows laptop or PC** | [**Kara-okay PC 1.4.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0): click `Kara-okay-PC-Setup-1.4.0.exe` under **Assets** |
@@ -38,31 +38,30 @@ Many karaoke apps hand you a player and leave the rest to you: find song files, 
 - **Works like the real thing.** It opens on **Select a Song**: every song has a five-digit number, with a printable songbook, a keypad and a reserve list. If you have used a videoke machine, you already know how to use it.
 - **Your own files, if you like.** Add your own songs, karaoke videos and sounds, or plug in a USB drive. No limit on how many.
 
-## 🆕 New in 1.9 (phone and TV)
+## 🆕 New in 2.0 (phone and TV)
 
-Kara-okay one point nine na! The sound you loved is back, and almost everything you asked for in the comments is here. Salamat sa bawat comment at message!
+Kara-okay two point o na! I read every comment. These are the things you asked for. Salamat!
 
 | | |
 |---|---|
-| 🎹 **The sound you loved is back, and better** | **Major** is the default sound again, clearer, and **every song plays at the same loudness**. Weak TV box? **Settings → Sound → Quality** (Auto adjusts by itself). **Classic** and **Dreamsam** are still one tap away in Sound. |
-| 🎵 **Melody guide OFF stays OFF** | Song after song. It now starts OFF. |
-| 📺 **The stage on the TV, your phone as the remote** | Put your phone's screen on the TV (Smart View, Screen mirroring, Wireless display or an HDMI cable) and sing. The TV shows the lyrics; the phone shows the songs and the controls. (Chromecast's Cast screen can't do this; there the TV shows the phone.) |
-| 🎬 **Record a video of your singing** | **Settings → Singing → Video too**, then ● while you sing: the whole stage (lyrics, background or your camera, the score) with your voice, saved in **Movies › Kara-okay**. Never the buttons or the menu. Android 8 and newer. |
-| 🔢 **Opens on "Select a Song"** | The videoke way: a big number to type, and **Quick picks** while nobody types. Type a number and sing; the song list is one button away. |
-| 🔍 **One box, and lyrics search** | Type a number, a title, a singer, or just a line of the lyrics you remember, and the song comes up. **Sort** by title, singer, number or newest, an **A–Z** bar, and a **NEW SONGS** button. |
-| 📱 **A simpler remote, with admin and guests** | Guests reserve songs and control only their own song; the admin code is in the stage's **Settings → TV and remote**. Send a **message** to the screen ("Happy birthday!"), or **send a song** from your phone (MIDI, KAR, MP3 or video): it plays once, then it is deleted. |
-| 🎶 **Music player** | Your own MP3s and MP4s between songs (**MUSIC**). It pauses when someone sings. |
-| 🎞️ **Longer background videos, and photos that change by themselves** | Photos change every 5, 8 or 10 seconds while you sing: **Settings → Screen and background → Change the picture**. |
-| 🎚️ **Equalizer apps work with Kara-okay** | Your phone's own sound effects (Dolby, SoundAlive) or an app like Wavelet can shape the sound: **Settings → Sound → Equalizer apps**. |
-| 📋 **RESERVED across the top** | The reserved songs in order, always in sight. After an interlude, the next line starts on the top row. |
-| 4️⃣ **Your own pictures for the 4-3-2-1** | **Settings → Singing → Count-in → Your pictures**. |
-| 📃 **Playlists** | Arrange the songs, and put your favourites into a playlist. |
-| ⌨️ **No surprise keyboard on a TV** | It opens only when you press OK on a search box. |
-| 💾 **Not enough room?** | The app checks before it downloads and offers **Light**: every song with the basic sound, without the big sound and the long videos. Downloads can **move to an SD card or a USB drive** (**Settings → Songs, app and about**), and updates no longer keep two copies of anything. |
-| 🚗 **Android 6 too** | Car stereos (head units) and older phones can install it now. |
-| ✨ **And more** | A louder score cheer (**Settings → Singing → Cheer volume**), white and yellow lyric colours, a Skip button you can turn off, and **Mic** always in the score choices. The calculator and the flashlight are gone from the phone app. |
+| 🌐 **Online: the song that isn't in the app** | Search a karaoke video online from the song list, while someone is singing, or from the remote, and reserve it like any other song. It plays at its turn, then the score, then the next song. Needs the internet; the video's own ads can show, and its score is for fun. |
+| ⏱️ **The score right after the last line** | No more waiting for a long ending. Turn it off in **Settings → Singing**. |
+| 🎤 **A steadier mic score** | The TV looks after its own microphone, song after song, also when the songs are reserved from a phone. |
+| 🔤 **Bigger letters** | A to Z, seven to a row, with a **123** button for numbers. |
+| 📋 **Playlists while singing** | Open a playlist under **Favorites** on the stage and reserve one song or all of them. The reserved songs now sit in a thin line at the very top, away from the faces. |
+| 🗣️ **A voice after the score** | A few words after the cheer, to match the score. Turn it off in **Settings → Singing**. |
+| 🔊 **Score volume and Number volume** | Each one up or down on its own (**Settings → Singing**). |
+| 💾 **Save your favorites** | Favorites, playlists and history in one small file, for a new phone. Or **send them from your phone to the TV**. |
+| 📣 **Sounds on the remote** | Applause, cheer, drum roll, ba dum tss, air horn and buzzer. And **ALL** shows every song. |
+| 📺 **Smooth mode** | For a slow TV or TV box, one switch at the top of **Settings → Sound**: lighter sound, and photos instead of videos behind the lyrics. Off puts your own choices back. |
+| 🔠 **Lyrics your way** | ALL CAPITALS, three lines on screen, and **Timing** for a late Bluetooth speaker or a phone cast to a TV (**Settings → Lyrics**). |
+| 🎼 **Key up to 12** | Twelve steps up or down, it was six. |
+| ⌨️ **Type to search** | On a TV with a keyboard or a keypad with letters, just type: the search opens by itself. |
+| 📱 **Bigger lyrics on the phone remote** | **A−** and **A+** on the lyrics of the remote, also in full screen. Each phone keeps its own size. |
+| 🗜️ **A .zip of MIDI files** | Add it as it is, no need to unpack it. |
+| 🛠️ **And more** | More room for the sound on a TV with a Bluetooth speaker, 174 songs with their lyrics put back in time, and Echo now goes by its right name, **Reverb**. |
 
-Already on 1.1 or newer? Open Kara-okay and it offers the update. Your favourites, history, playlists and own songs stay. From 1.8 the songs are not downloaded again: only the new sound, the longer videos and the lyrics search download once (about 650 MB).
+Already on 1.1 or newer? Open Kara-okay and it offers the update. Your favorites, history, playlists and own songs stay, and from 1.9 nothing is downloaded again.
 
 ## 💻 Kara-okay PC
 
@@ -140,7 +139,7 @@ Already on PC 1.3.0 or older? Open Kara-okay and it offers the update. Your own 
 | 🎚️ **Sound mixer** | Bass, drums, melody and the rest of the band from 0 to 200%, bass boost, treble and echo, also while you sing. Equalizer apps (Dolby, SoundAlive, Wavelet) can shape the sound too. |
 | ✍️ **Fix the lyrics yourself** | Change a song's words, move them earlier or later, or tap along to set each line. |
 | 🎹 **Sound banks** | **Major** plays every song, each one at the same loudness, and **Classic** and **Dreamsam** are one tap away in Sound. You can add your own `.sf2` sound, big ones too: each song loads only the instruments it plays, so it works on an everyday phone. Switch any time, even mid-song. |
-| 📶 **Download once, sing offline** | About 1.2 GB on a phone, TV or PC (**Light**, for a phone or TV short of room: about 570 MB), downloaded once. Pause it and resume later without losing anything. The downloads can move to an SD card or a USB drive. After that, no internet needed. |
+| 📶 **Download once, sing offline** | About 1.2 GB on a phone, TV or PC (**Light**, for a phone or TV short of room: about 570 MB), downloaded once. Pause it and resume later without losing anything. The downloads can move to an SD card or a USB drive. After that, no internet needed (only for Online songs). |
 | 📖 **Printable songbook** | A PDF songbook, by category and by artist, with every song's number, your own songs included. Make it in the app with **Songbook (PDF)** (on a phone, at the top of **Settings**), and print it for the party table. |
 | 📺 **Android TV and phone remote** | The same app runs on Android TV, Google TV and TV boxes. Reserve songs and control the TV from your phone, with the lyrics on it too, or let guests scan a QR code with any phone, even while someone sings. Guests control only their own songs, the admin all of them; anyone can send a message to the screen or a song from their phone. No Wi-Fi? Use Bluetooth. No TV box? Mirror your phone to the TV, or make a second phone the stage. |
 | 🎵 **Your own songs too** | Add your own MIDI, KAR and MP3 songs (an MP3 with its `.lrc` lyrics), karaoke videos (MP4, MKV, WebM) and `.sf2` sounds. On a TV, send them from your phone. |
@@ -155,7 +154,7 @@ Already on PC 1.3.0 or older? Open Kara-okay and it offers the update. Your own 
 
 ### On a phone
 
-1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest) and tap **Kara-okay-1.9.0.apk** under **Assets**.
+1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest) and tap **Kara-okay-2.0.0.apk** under **Assets**.
 2. **Open the file** when it finishes downloading. If Android asks, allow Chrome to **install unknown apps**. Every app installed from outside the Play Store needs this once.
 3. If **Google Play Protect** shows a warning, tap **More details → Install anyway**.
 4. **Open Kara-okay** and, under **Ready to sing**, tap **Download songs**. Wi-Fi is best; on mobile data the app asks first. (Short of room? Pick **Light**. Only want your own songs? Pick **My own songs**.)
@@ -168,8 +167,8 @@ Already have an older version? Install the new one over it. **Your favourites, h
 For Android TV, Google TV or a TV box:
 
 1. Install the free **Downloader** app from the TV's Google Play (on a Fire TV Stick, from the Amazon Appstore).
-2. Open it and type `github.com/PrinceSanguan/KARA-OKAY/releases/tag/v1.9.0`
-3. Pick **Kara-okay-1.9.0.apk** and install it.
+2. Open it and type `github.com/PrinceSanguan/KARA-OKAY/releases/latest`
+3. Pick **Kara-okay-2.0.0.apk** and install it.
 4. Open Kara-okay on the TV and, under **Ready to sing**, press **Download songs**.
 5. To use your phone as the remote, scan the QR code on the TV, or the small one in its corner while a song plays.
 
@@ -211,7 +210,7 @@ Yes, on phone, TV and PC. Download it, install it, and sing. There is nothing to
 <details>
 <summary><b>Is it safe to install?</b></summary>
 <br>
-Yes. Kara-okay needs no account and has no ads. On a phone, it asks for internet (to download songs and to talk to the TV on your Wi-Fi), notifications (to show download progress) and your OK to install its own updates. The microphone is asked for only if you pick the <b>Mic</b> score or record your singing; a recording is made only when you tap ● and stays on your phone. The camera is asked for only if you turn on the camera behind the lyrics: it is shown on the screen and never sent anywhere, and it is saved only in a video you record with <b>Video too</b> on, on your phone. Bluetooth ("Nearby devices") is asked for only if you use the Bluetooth remote. Access to your files is asked for only if you turn on the <b>Kara-okay folder</b>; music folders and USB or SD folders are picked with Android's own picker. It never deletes your files or sends them anywhere. It never asks for your contacts or location.
+Yes. Kara-okay needs no account and has no ads of its own (a video you pick under <b>Online</b> can show its site's ads). On a phone, it asks for internet (to download songs and to talk to the TV on your Wi-Fi), notifications (to show download progress) and your OK to install its own updates. The microphone is asked for only if you pick the <b>Mic</b> score or record your singing; a recording is made only when you tap ● and stays on your phone. The camera is asked for only if you turn on the camera behind the lyrics: it is shown on the screen and never sent anywhere, and it is saved only in a video you record with <b>Video too</b> on, on your phone. Bluetooth ("Nearby devices") is asked for only if you use the Bluetooth remote. Access to your files is asked for only if you turn on the <b>Kara-okay folder</b>; music folders and USB or SD folders are picked with Android's own picker. It never deletes your files or sends them anywhere. It never asks for your contacts or location.
 <br><br>
 On a PC, Windows asks once for your OK while installing. Kara-okay PC records when you press <b>Ctrl + R</b>, and for <b>Instant replay</b>: the last three songs sung with a mic on, so you can hear them again. Both stay on your PC and are never sent anywhere; turn Instant replay off in <b>★ Tonight</b>.
 </details>
@@ -225,7 +224,7 @@ Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for new apps 
 <details>
 <summary><b>Does it need internet?</b></summary>
 <br>
-Only for the first download, about 1.2 GB on a phone, TV or PC (Light, on a phone or TV: about 570 MB; Dreamsam only if you ask for it), and to find an MP3's lyrics online when you ask. After that it works fully offline, on phone, TV and PC.
+Only for the first download, about 1.2 GB on a phone, TV or PC (Light, on a phone or TV: about 570 MB; Dreamsam only if you ask for it), and to find an MP3's lyrics online when you ask. After that every song in the app works fully offline, on phone, TV and PC. Only <b>Online</b> songs need the internet each time.
 </details>
 
 <details>
@@ -269,7 +268,7 @@ Yes, since 1.5.0. Open <b>Settings → Your songs and sounds → Make an MP3 int
 <details>
 <summary><b>How do I put it on my TV?</b></summary>
 <br>
-On an Android TV or Google TV box, install the free <b>Downloader</b> app from the TV's Google Play. Open it, type <code>github.com/PrinceSanguan/KARA-OKAY/releases/tag/v1.9.0</code>, pick <code>Kara-okay-1.9.0.apk</code> and install it. Then open Kara-okay on the TV and download the songs once, the same as on a phone.
+On an Android TV or Google TV box, install the free <b>Downloader</b> app from the TV's Google Play. Open it, type <code>github.com/PrinceSanguan/KARA-OKAY/releases/latest</code>, pick <code>Kara-okay-2.0.0.apk</code> and install it. Then open Kara-okay on the TV and download the songs once, the same as on a phone.
 <br><br>
 No Android on the TV? Since 1.9, mirror your phone to it (Smart View, Screen mirroring, Wireless display or an HDMI cable): the TV shows the stage and the phone stays the remote. It is on by default (<b>Settings → Screen and background → Stage on the TV</b>). Chromecast's Cast screen can't do this; there the TV just shows the phone. Have a laptop instead? Use Kara-okay PC and an HDMI cable.
 </details>
