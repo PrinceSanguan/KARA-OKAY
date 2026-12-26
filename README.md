@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/latest"><img src="https://img.shields.io/badge/Download-Phone_%26_TV-00C39A?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android phone and TV"></a>
-  <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0"><img src="https://img.shields.io/badge/Download-Windows_PC-0A6B4E?style=for-the-badge" alt="Download for Windows PC"></a>
+  <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.1"><img src="https://img.shields.io/badge/Download-Windows_PC-0A6B4E?style=for-the-badge" alt="Download for Windows PC"></a>
   <img src="https://img.shields.io/badge/Price-Free-72F5B6?style=for-the-badge&labelColor=00301F" alt="Free">
 </p>
 
@@ -21,10 +21,10 @@
 
 | Where will you sing? | Get it here |
 |---|---|
-| 📱 **Android phone or tablet** | [**Kara-okay 2.0.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest): tap `Kara-okay-2.0.0.apk` under **Assets** |
+| 📱 **Android phone or tablet** | [**Kara-okay 2.0.2**](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest): tap `Kara-okay-2.0.2.apk` under **Assets** |
 | 📺 **Android TV, Google TV or TV box** | The same app: see [On a TV](#on-a-tv) below |
 | 🚗 **Android car stereo** | The same app, Android 6.0 or newer: see [Will it run on my device?](#will-it-run-on-my-device) |
-| 💻 **Windows laptop or PC** | [**Kara-okay PC 1.4.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0): click `Kara-okay-PC-Setup-1.4.0.exe` under **Assets** |
+| 💻 **Windows laptop or PC** | [**Kara-okay PC 1.4.1**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.1): click `Kara-okay-PC-Setup-1.4.1.exe` under **Assets** |
 
 > **Tagalog:** Sa phone, buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `.apk`, tapos **Install**. Sa TV, gamitin ang libreng **Downloader** app. Sa PC, i-click ang `.exe`, buksan, at kapag lumabas ang *"Windows protected your PC"*, i-click ang **More info → Run anyway**. Libre lahat, walang bayad.
 
@@ -47,7 +47,7 @@ Kara-okay two point o na! I read every comment. These are the things you asked f
 | 🌐 **Online: the song that isn't in the app** | Search a karaoke video online from the song list, while someone is singing, or from the remote, and reserve it like any other song. It plays at its turn, then the score, then the next song. Needs the internet; the video's own ads can show, and its score is for fun. |
 | ⏱️ **The score right after the last line** | No more waiting for a long ending. Turn it off in **Settings → Singing**. |
 | 🎤 **A steadier mic score** | The TV looks after its own microphone, song after song, also when the songs are reserved from a phone. |
-| 🔤 **Bigger letters** | A to Z, seven to a row, with a **123** button for numbers. |
+| 🔤 **Letters your way** | Taller keys in QWERTY order, or A to Z, seven to a row (**Settings → Singing → Keypad**). |
 | 📋 **Playlists while singing** | Open a playlist under **Favorites** on the stage and reserve one song or all of them. The reserved songs now sit in a thin line at the very top, away from the faces. |
 | 🗣️ **A voice after the score** | A few words after the cheer, to match the score. Turn it off in **Settings → Singing**. |
 | 🔊 **Score volume and Number volume** | Each one up or down on its own (**Settings → Singing**). |
@@ -56,7 +56,7 @@ Kara-okay two point o na! I read every comment. These are the things you asked f
 | 📺 **Smooth mode** | For a slow TV or TV box, one switch at the top of **Settings → Sound**: lighter sound, and photos instead of videos behind the lyrics. Off puts your own choices back. |
 | 🔠 **Lyrics your way** | ALL CAPITALS, three lines on screen, and **Timing** for a late Bluetooth speaker or a phone cast to a TV (**Settings → Lyrics**). |
 | 🎼 **Key up to 12** | Twelve steps up or down, it was six. |
-| ⌨️ **Type to search** | On a TV with a keyboard or a keypad with letters, just type: the search opens by itself. |
+| ⌨️ **Type to search** | With a keyboard, Bluetooth too, or a keypad with letters, just type: the search opens by itself. |
 | 📱 **Bigger lyrics on the phone remote** | **A−** and **A+** on the lyrics of the remote, also in full screen. Each phone keeps its own size. |
 | 🗜️ **A .zip of MIDI files** | Add it as it is, no need to unpack it. |
 | 🛠️ **And more** | More room for the sound on a TV with a Bluetooth speaker, 174 songs with their lyrics put back in time, and Echo now goes by its right name, **Reverb**. |
@@ -70,7 +70,7 @@ Kara-okay's videoke on a Windows laptop or PC, plus what a phone can't do:
 | | |
 |---|---|
 | 🎚️ **A mixer for every instrument** | Every instrument in the song has its own slider, mute and solo. Drums too loud? Turn just the drums down. |
-| 🎤 **Two microphones** | Two mics, each with its own volume, echo and reverb. If a mic starts to howl, Kara-okay turns it down for you. |
+| 🎤 **Two microphones** | Two mics, each with its own volume, echo and reverb. If a mic starts to howl, Kara-okay turns it down for you (there is a switch for it). |
 | 💿 **DJ mode** | Press F3: two decks and a crossfader. Change the speed and the key while the song plays. |
 | 🔁 **No gap between songs** | The reserved songs play one after another, with a fade or with no gap at all. |
 | 🎧 **Headphones for the DJ** | Hear the next song in your headphones before the room does. |
@@ -80,6 +80,20 @@ Kara-okay's videoke on a Windows laptop or PC, plus what a phone can't do:
 | 📱 **Guests' phones as the remote** | Guests scan the QR code on the screen and reserve or skip songs from their own phones. |
 
 The same 47,000+ songs by number. Your own MIDI, KAR and MP3 songs, karaoke videos and `.sf2` sounds work too: just drag them onto the window. [How to install it](#on-a-windows-laptop-or-pc).
+
+### 🛠️ Fixed in PC 1.4.1
+
+The bugs you reported:
+
+| | |
+|---|---|
+| 🎵 **Restart keeps your key** | +5 used to play as +10 after a Restart. |
+| 🌐 **Online songs with no sound** | They play on the speakers you picked in Kara-okay, also when Windows had the player muted. |
+| 🎤 **Loud singing is not howling** | The mics are turned down only for a real squeal from the speakers, and there is a switch: **Sound devices → Bantay sa feedback**. |
+| 🏆 **The score comes sooner** | No more long silence at the end of some songs. |
+| 📱 **Songs sent from a phone** | They wait for their turn, however long it takes. |
+| 📁 **Adding folders is faster** | Songs, photos and videos; your own files are never touched. |
+| 🔊 **Steadier sound between songs** | More music is kept ready ahead, with no added mic delay. |
 
 ### 🆕 New in PC 1.4
 
@@ -95,7 +109,7 @@ You commented, we read every one, and here it is. Salamat!
 | 🏆 **Score ON/OFF in one click** | The **Score** button, or **Ctrl + S**: off for a singing contest. |
 | 🛠️ **Fixed** | The Bluetooth remote connects again after Bluetooth is turned off and on, or the PC sleeps. |
 
-Already on PC 1.3.0 or older? Open Kara-okay and it offers the update. Your own songs, favourites, playlists and settings stay.
+Already on PC 1.4.0 or older? Open Kara-okay and it offers the update. Your own songs, favourites, playlists and settings stay.
 
 ## Screenshots
 
@@ -154,7 +168,7 @@ Already on PC 1.3.0 or older? Open Kara-okay and it offers the update. Your own 
 
 ### On a phone
 
-1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest) and tap **Kara-okay-2.0.0.apk** under **Assets**.
+1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest) and tap **Kara-okay-2.0.2.apk** under **Assets**.
 2. **Open the file** when it finishes downloading. If Android asks, allow Chrome to **install unknown apps**. Every app installed from outside the Play Store needs this once.
 3. If **Google Play Protect** shows a warning, tap **More details → Install anyway**.
 4. **Open Kara-okay** and, under **Ready to sing**, tap **Download songs**. Wi-Fi is best; on mobile data the app asks first. (Short of room? Pick **Light**. Only want your own songs? Pick **My own songs**.)
@@ -168,7 +182,7 @@ For Android TV, Google TV or a TV box:
 
 1. Install the free **Downloader** app from the TV's Google Play (on a Fire TV Stick, from the Amazon Appstore).
 2. Open it and type `github.com/PrinceSanguan/KARA-OKAY/releases/latest`
-3. Pick **Kara-okay-2.0.0.apk** and install it.
+3. Pick **Kara-okay-2.0.2.apk** and install it.
 4. Open Kara-okay on the TV and, under **Ready to sing**, press **Download songs**.
 5. To use your phone as the remote, scan the QR code on the TV, or the small one in its corner while a song plays.
 
@@ -176,7 +190,7 @@ No Android on your TV? Since 1.9 your phone can put the stage on it: mirror the 
 
 ### On a Windows laptop or PC
 
-1. Open [Kara-okay PC 1.4.0](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0) and click **Kara-okay-PC-Setup-1.4.0.exe** under **Assets** (125 MB).
+1. Open [Kara-okay PC 1.4.1](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.1) and click **Kara-okay-PC-Setup-1.4.1.exe** under **Assets** (125 MB).
 2. Open the file. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**. Kara-okay is new, so Windows doesn't know it yet. It is not a virus.
 3. Pick **Install for all users**, and click **Yes** when Windows asks.
 4. Click **Next** until **Install**, then **Finish**. Kara-okay opens and downloads the songs and sounds once (about 800 MB). After that, it works without internet.
@@ -218,7 +232,7 @@ On a PC, Windows asks once for your OK while installing. Kara-okay PC records wh
 <details>
 <summary><b>Windows says "Windows protected your PC". What do I do?</b></summary>
 <br>
-Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for new apps it doesn't know yet; it goes away as more people install Kara-okay. It is not a virus. If you want to check the file, its SHA-256 is on the <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.0">release page</a>.
+Click <b>More info</b>, then <b>Run anyway</b>. Windows shows this for new apps it doesn't know yet; it goes away as more people install Kara-okay. It is not a virus. If you want to check the file, its SHA-256 is on the <a href="https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.1">release page</a>.
 </details>
 
 <details>
@@ -268,7 +282,7 @@ Yes, since 1.5.0. Open <b>Settings → Your songs and sounds → Make an MP3 int
 <details>
 <summary><b>How do I put it on my TV?</b></summary>
 <br>
-On an Android TV or Google TV box, install the free <b>Downloader</b> app from the TV's Google Play. Open it, type <code>github.com/PrinceSanguan/KARA-OKAY/releases/latest</code>, pick <code>Kara-okay-2.0.0.apk</code> and install it. Then open Kara-okay on the TV and download the songs once, the same as on a phone.
+On an Android TV or Google TV box, install the free <b>Downloader</b> app from the TV's Google Play. Open it, type <code>github.com/PrinceSanguan/KARA-OKAY/releases/latest</code>, pick <code>Kara-okay-2.0.2.apk</code> and install it. Then open Kara-okay on the TV and download the songs once, the same as on a phone.
 <br><br>
 No Android on the TV? Since 1.9, mirror your phone to it (Smart View, Screen mirroring, Wireless display or an HDMI cable): the TV shows the stage and the phone stays the remote. It is on by default (<b>Settings → Screen and background → Stage on the TV</b>). Chromecast's Cast screen can't do this; there the TV just shows the phone. Have a laptop instead? Use Kara-okay PC and an HDMI cable.
 </details>
