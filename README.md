@@ -23,6 +23,7 @@
 |---|---|
 | 📱 **Android phone or tablet** | [**Kara-okay 2.0.2**](https://github.com/PrinceSanguan/KARA-OKAY/releases/latest): tap `Kara-okay-2.0.2.apk` under **Assets** |
 | 📺 **Android TV, Google TV or TV box** | The same app: see [On a TV](#on-a-tv) below |
+| 💾 **A TV or TV box with no internet** | [**Kara-okay USB 1.1.0**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/usb-v1.1.0): every song on a USB stick, see [On a USB stick](#on-a-usb-stick) |
 | 🚗 **Android car stereo** | The same app, Android 6.0 or newer: see [Will it run on my device?](#will-it-run-on-my-device) |
 | 💻 **Windows laptop or PC** | [**Kara-okay PC 1.4.1**](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/pc-v1.4.1): click `Kara-okay-PC-Setup-1.4.1.exe` under **Assets** |
 
@@ -62,6 +63,21 @@ Kara-okay two point o na! I read every comment. These are the things you asked f
 | 🛠️ **And more** | More room for the sound on a TV with a Bluetooth speaker, 174 songs with their lyrics put back in time, and Echo now goes by its right name, **Reverb**. |
 
 Already on 1.1 or newer? Open Kara-okay and it offers the update. Your favorites, history, playlists and own songs stay, and from 1.9 nothing is downloaded again.
+
+## 💾 On a USB stick
+
+No internet at the TV? **Kara-okay USB** plays the same 47,000+ songs from a USB stick, with nothing to download on the TV. It works on Android TV, TV boxes, phones and tablets with Android 6 or newer.
+
+1. On a computer, get the **.zip** and the **.apk** from [Kara-okay USB 1.1.0](https://github.com/PrinceSanguan/KARA-OKAY/releases/tag/usb-v1.1.0).
+2. Copy both to a USB stick (1 GB or more, FAT32), at the top, not in a folder. **Do not extract the .zip.**
+3. Put the stick in the TV, open it with the TV's file manager and install the .apk.
+4. Open the app, press **Allow**, and sing.
+
+**Android TV 11 or 12** needs the .apk with `TV-Android-11-12` in its name: those TVs have no setting that lets a normal app read a USB stick. Not sure which Android the TV has? Install the first one; it tells you if the TV needs the other.
+
+**Already have Kara-okay USB?** Install only the new .apk. The .zip on your stick still works, and your favorites and settings stay.
+
+Your own songs can live on the same stick: make a `Kara-okay` folder beside the .zip, with `Songs`, `Videos`, `Sounds` and `Backgrounds` inside.
 
 ## 💻 Kara-okay PC
 
